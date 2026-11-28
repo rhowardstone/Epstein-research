@@ -184,7 +184,7 @@ Two versions of an SDNY prosecution status memo (likely updates to senior DOJ of
 **Identity assessment (revised 2026-02-13):** The redacted person's identity cannot be confirmed from the available documents. Two candidates exist:
 
 - **Sarah Kellen** is the stronger match for the scheduling language. Plea draft documents in [EFTA00089268](https://www.justice.gov/epstein/files/DataSet%209/EFTA00089268.pdf) reference "hundreds of appointments," "dozens of minors," and "2-3/day" — closely matching the DAG memo's "hundreds of sexual massages." The scheduling role is consistently Kellen's primary documented function. Susan Necheles, who later represented Maxwell at trial, served as defense counsel for this co-conspirator.
-- **Nadia Marcinkova** is a stronger match for the "also a victim" language, given her documented history of being brought from Yugoslavia as a minor and Epstein's control over her appearance and health. SDNY Human Trafficking Coordinators described the person under plea consideration as a "victim-participant" ([EFTA00024285](https://www.justice.gov/epstein/files/DataSet%208/EFTA00024285.pdf)), which is more consistent with Marcinkova's profile.
+- **Nadia Marcinkova** is a stronger match for the "also a victim" language, given her documented history of being brought from Slovakia as a minor and Epstein's control over her appearance and health (see the correction below on "Yugoslavia"). SDNY Human Trafficking Coordinators described the person under plea consideration as a "victim-participant" ([EFTA00024285](https://www.justice.gov/epstein/files/DataSet%208/EFTA00024285.pdf)), which is more consistent with Marcinkova's profile.
 
 On balance, the plea draft evidence more strongly supports Kellen. Earlier versions of this report stated this "matches Nadia Marcinkova precisely," which was an overstatement given the ambiguity.
 
@@ -426,11 +426,61 @@ The document notes:
 
 ---
 
+## CORRECTION (2026-11-28): SLOVAKIA, NOT YUGOSLAVIA
+
+Earlier versions of this report said Marcinkova was brought from **Yugoslavia**.
+That was wrong, and the way it was wrong is worth recording, because the error
+is in the source material rather than in the arithmetic.
+
+Reported by a reader, **Peter**, in the comments on this page: *"Marcinkova is
+from Slovakia not Yugoslavia."* He is right, and the corpus settles it twice
+over with primary records:
+
+- **[EFTA01246830](https://epstein-data.com/EFTA01246830)** — a Florida
+  Highway Safety and Motor Vehicles departure record held in her own evidence
+  file (stamped `MM14-NADA MARCINKOVA-000004`), country of departure
+  **SLOVAKIA**.
+- **[EFTA00585893](https://epstein-data.com/EFTA00585893)** — a customs
+  declaration letter signed **Jeffrey Epstein**, shipping a motorcycle to
+  *"Peter Marcinkova, Malinovia 14, Presov, Slovakia 08001"* — her family, at
+  an address in eastern Slovakia.
+- **[HOUSE_OVERSIGHT_021985](https://epstein-data.com/HOUSE_OVERSIGHT_021985)**
+  states it in as many words: *"Nadia Marcinkova comes from Slovakia."*
+
+Slovakia was part of **Czechoslovakia**, never part of Yugoslavia, so this is
+not a border-redrawing question. It is a straight error.
+
+**Where "Yugoslavia" comes from, and why it matters.** Every instance of it in
+this corpus traces to one line of source material: the Palm Beach police
+report's account of a victim's sworn statement, which Detective Recarey
+summarised as Epstein having *"purchased [Marcinkova] from her family in
+Yugoslavia"* and bragging that he brought her to the United States to be his
+*"Yugoslavian sex slave"*. The press carried that wording verbatim
+([EFTA00215388](https://epstein-data.com/EFTA00215388),
+[EFTA02735689](https://epstein-data.com/EFTA02735689)) and it reached House
+Oversight material from there
+([HOUSE_OVERSIGHT_017965](https://epstein-data.com/HOUSE_OVERSIGHT_017965)).
+
+That same sentence is **contested in the record**. Epstein's defence filing at
+[DOJ-OGR-00032568 p22](https://epstein-data.com/DOJ-OGR-00032568#page=22)
+attacks it directly: *"Detective Recarey also claims (Police Report at 40) that
+during the sworn statement said 'Epstein had purchased [Marcinkova] from her
+family in Yugoslavia . . .' No such statement is made by [redacted], who refers
+to Marcinkova as Epstein's 'girlfriend'."*
+
+So the correct framing is not that one country name replaces another. It is
+that **"Yugoslavia" is a characterisation inside a disputed police summary,
+while "Slovakia" is what the primary documents say** — a motor vehicle record
+and a letter Epstein signed himself. This report now uses Slovakia, and keeps
+the "Yugoslavia" language only where it is quoting a source that used it.
+
+---
+
 ## SECTION 10: TIMELINE
 
 | Date | Event | Source |
 |---|---|---|
-| ~Late 1990s | Marcinkova allegedly brought from Yugoslavia to the United States by Epstein | Public reporting / victim testimony |
+| ~Late 1990s | Marcinkova allegedly brought from **Slovakia** to the United States by Epstein | Primary records (see correction); press accounts and the police report say "Yugoslavia" |
 | 1997-05-09 | "Nadia ?" appears on flight log (possibly Marcinkova at ~15-16 years old, or different Nadia) | Knowledge graph entity 191 |
 | 2003-09-22 | First documented flight as "Marcinkova, Nadia" with Epstein | Knowledge graph entity 398 |
 | 2003-2006 | 124 flights with Epstein over ~2.3 years | Flight logs |

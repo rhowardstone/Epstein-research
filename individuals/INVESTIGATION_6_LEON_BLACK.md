@@ -53,6 +53,50 @@ The most complete version appears in **[EFTA01660622](https://www.justice.gov/ep
 > 1. [victim] state[d she gave Black] a massage while Bla[ck was naked and] another female gave [Black a blowjob / made] her perform oral sex[.] [Made jokes about] Black's penis size.
 > 2. [victim] state[d Black ra]ped her numerous [times and sex traffic[ked her] (including at Epstein's). [Black threatened her] life and stated he [had connections with the police/powerful people]. [He ea]rned his money from [Les W]exner."
 
+### Allegation 1, from the interview itself (added 2026-11-28)
+
+The reconstruction above was assembled from a redaction-damaged summary. The
+underlying interview is in the release in clean text, and a reader —
+**Acorn**, in the comments on this page — pointed at it:
+**[EFTA01250052](https://epstein-data.com/EFTA01250052)**, an eight-page
+FBI **FD-302**, interview conducted **24 October 2019** at One Saint Andrews
+Plaza (SDNY), drafted 21 January 2020, file **50D-NY-3027571**, with an AUSA,
+a Special Agent, a detective and the witness's counsel present.
+
+The witness's name is redacted throughout, and nothing here identifies her.
+What the document records, in its own words
+([page 5](https://epstein-data.com/EFTA01250052?page=5)), is a first-person
+account of the episode the summary compresses into one bracketed line:
+
+> *"...was called up to give BLACK a massage so she went up. It was not a
+> massage and she gave BLACK a blow job. Afterwards she wanted to wash her
+> mouth out and was grossed out. EPSTEIN thought it was funny and he laughed
+> about how small BLACK's penis was."*
+
+Three things this adds that the summary does not carry:
+
+1. **It is an interview, not a précis, and it fixes a guess.** The summary's
+   "[Victim made comments about] Black's penis size" is a *bracketed
+   reconstruction* — the report's own reading of a damaged line. The interview
+   attributes the remark to **Epstein**: he "thought it was funny and he
+   laughed about how small BLACK's penis was", and the witness "laughed a bit
+   but later on disclosed that she was not OK with what happened". (The page's
+   text layer interleaves two columns, so that sentence reads scrambled in the
+   extracted text; it is clear on the page image.)
+2. **Coercion is described, not implied.** The same page records that her
+   massage school had been paid for by Epstein *"so she was made to think she
+   was in debt to him"*, and that she *"felt she had to give these massages to
+   these men"*. The men did not pay; Epstein did.
+3. **A second man is named in the same interview**, immediately after:
+   *"Another incident was with a man known to [her] as JESS DALEY (later
+   learned to be JES STALEY ...) who worked for JP MORGAN."* The interview
+   also places **Lesley Groff** in the arranging of the first encounter, and
+   describes **Jean-Luc Brunel** bringing girls.
+
+Treat all of this as what it is: **statements a witness gave to the FBI**,
+recorded by an agent, not findings of fact by a court. Leon Black has denied
+wrongdoing and has never been charged.
+
 ### The Barr/Black NTOC Entry
 
 Immediately below the individual Leon Black section, all four documents contain a joint entry:
@@ -442,6 +486,7 @@ The allegations against Leon Black are not from a single anonymous tip. They der
 - **Victim B** ([EFTA00096366](https://www.justice.gov/epstein/files/DataSet%209/EFTA00096366.pdf), ADA notes, September 2020): Raped in Manhattan, Hamptons, and Westchester 2010-2014; received $1M; retains phone with correspondence.
 - **Victim C** ([EFTA01246236](https://www.justice.gov/epstein/files/DataSet%209/EFTA01246236.pdf), FBI 302, May 2021, 8 pages): Met Black 2008; biting violence; $2.6M transfers; drugged and raped July 2014; "Glen Dubin's brother took [victim] out. Mark Zuckerman took her out"; Weinstein "walks into the shower"; "BLACK said he was paying JEFFREY EPSTEIN and HARVEY WEINSTEIN to take care of [victim]"; introduced to Prince Andrew.
 - **Victim D** (DANY call memo, June 2023): Recruited at 17 via gymnastics coach "Mary Small"; violent 2001 assault requiring medical attention.
+- **The 24 October 2019 FD-302** ([EFTA01250052](https://epstein-data.com/EFTA01250052), 8 pages, file 50D-NY-3027571): the clean primary source for Allegation 1 above, and the only one of these that also names **Jes Staley** and places **Lesley Groff** in the arrangement. Added 2026-11-28 after a reader flagged it; see the section "Allegation 1, from the interview itself".
 
 ### 13.2 -- The FBI Treated This Seriously
 
