@@ -126,7 +126,7 @@ These numbers rank among the most-called in the dataset but have no identifying 
 | Number | Calls | Location | Notes |
 |--------|-------|----------|-------|
 | (917) 957-5341 | 335 | New York | Called at 1:30 AM alongside Nadia and Maxwell (EFTA01263776). Called internationally while Epstein was abroad (EFTA01312410). Called 4 times in 32 minutes on Aug 9, 2004. Inner circle — likely a prepaid/personal phone. |
-| unspecified (redacted) | 233 | New York | Same late-night calling clusters as 957-5341. Zero web footprint. |
+| *(number withheld at her request)* | 233 | New York | Same late-night calling clusters as 957-5341. Zero web footprint. |
 | (786) 246-6607 | 128 | Miami | Called both TO and FROM Epstein's lines (CDR shows incoming calls). FBI subpoena context but no name. |
 | (740) 802-4061 | 111 | Marion, OH | Cell tower data shows "MARION OH" — **not** New Albany. Called both TO and FROM Epstein lines. Marion is ~50 miles north of Columbus. |
 | (614) 284-1783 | 103 | Columbus, OH | Wireless (New Cingular/AT&T). Columbus is Wexner territory (L Brands HQ). |
