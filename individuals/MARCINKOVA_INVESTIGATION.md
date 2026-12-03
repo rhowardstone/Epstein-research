@@ -272,7 +272,7 @@ The knowledge graph contains four entities potentially referring to Nadia:
 | Forest Sawyer | 1 | Feb 24, 2004 |
 | Manuela Stoetter | 1 | Jan 2, 2004 |
 | Chauntae Davies | 1 | Jan 23, 2004 |
-| unspecified (redacted) | 1 | Nov 8, 2005 |
+| *(name withheld at her request)* | 1 | Nov 8, 2005 |
 | Paula Halada | 1 | Sept 25, 2005 |
 
 ### 5.3 Notable Flight Companions
